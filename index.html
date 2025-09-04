@@ -6,60 +6,115 @@
 -->
 <html>
 	<head>
-		<title>Directive by HTML5 UP</title>
+		<!-- Page Title -->
+		<title>HustleHub | Turn Free Time Into Income</title>
+
+		<!-- Character Encoding -->
 		<meta charset="utf-8" />
+
+		<!-- Responsive Design -->
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+
+		<!-- SEO / Description -->
+		<meta name="description" content="HustleHub: Connect with skilled service providers in your area and earn money from your free time. Book or offer services like tutoring, cooking, laundry, hair, and more.">
+
+		<!-- Favicon -->
+		<link rel="icon" href="images/favicon.ico" type="image/x-icon" />
+
+		<!-- CSS Styles -->
 		<link rel="stylesheet" href="assets/css/main.css" />
+
+		<!-- Google Fonts -->
+		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+		<!-- Font Awesome for Icons -->
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+		<!-- Optional: Custom CSS for MVP tweaks -->
+		<link rel="stylesheet" href="assets/css/custom.css" />
 	</head>
+
 	<body class="is-preload">
 
-		<!-- Header -->
-			<div id="header">
-				<span class="logo icon fa-paper-plane"></span>
-				<h1>Hi. This is Directive.</h1>
-				<p>A responsive HTML5 + CSS3 site template designed by <a href="http://html5up.net">HTML5 UP</a>
-				<br />
-				and released for free under the <a href="http://html5up.net/license">Creative Commons license</a>.</p>
-			</div>
+
+	<!-- Header / Hero -->
+	<div id="header">
+		<span class="logo icon fa-briefcase"></span>
+		<h1>HustleHub</h1>
+		<p>Turn your free time into income. Every skill has value.</p>
+		<ul class="actions special">
+			<li><a href="#services" class="button">Browse Services</a></li>
+			<li><a href="#booking" class="button">Offer a Service</a></li>
+		</ul>
+	</div>
 
 		<!-- Main -->
 			<div id="main">
 
 				<header class="major container medium">
-					<h2>We conduct experiments that
-					<br />
-					may or may not seriously
-					<br />
-					break the universe</h2>
-					<!--
-					<p>Tellus erat mauris ipsum fermentum<br />
-					etiam vivamus nunc nibh morbi.</p>
-					-->
+					<h2>Turn Your Free Time into Income</h2>
+					<p>HustleHub connects skilled individuals with people who need their services. Offer anything from tutoring, cooking, laundry, gardening, hair styling, and more – and get paid for it.</p>
+					<ul class="actions special">
+						<li><a href="#services" class="button">Browse Services</a></li>
+						<li><a href="#booking" class="button">Offer a Service</a></li>
+					</ul>
 				</header>
 
-				<div class="box alt container">
-					<section class="feature left">
-						<a href="#" class="image icon solid fa-signal"><img src="images/pic01.jpg" alt="" /></a>
-						<div class="content">
-							<h3>The First Thing</h3>
-							<p>Vitae natoque dictum etiam semper magnis enim feugiat amet curabitur tempor orci penatibus. Tellus erat mauris ipsum fermentum etiam vivamus eget. Nunc nibh morbi quis fusce lacus.</p>
-						</div>
-					</section>
-					<section class="feature right">
-						<a href="#" class="image icon solid fa-code"><img src="images/pic02.jpg" alt="" /></a>
-						<div class="content">
-							<h3>The Second Thing</h3>
-							<p>Vitae natoque dictum etiam semper magnis enim feugiat amet curabitur tempor orci penatibus. Tellus erat mauris ipsum fermentum etiam vivamus eget. Nunc nibh morbi quis fusce lacus.</p>
-						</div>
-					</section>
-					<section class="feature left">
-						<a href="#" class="image icon solid fa-mobile-alt"><img src="images/pic03.jpg" alt="" /></a>
-						<div class="content">
-							<h3>The Third Thing</h3>
-							<p>Vitae natoque dictum etiam semper magnis enim feugiat amet curabitur tempor orci penatibus. Tellus erat mauris ipsum fermentum etiam vivamus eget. Nunc nibh morbi quis fusce lacus.</p>
-						</div>
-					</section>
-				</div>
+
+				<!-- Services / Listings with Filters -->
+<div class="box alt container" id="services">
+    <h2>Explore Available Services</h2>
+
+    <!-- Filters -->
+    <div id="filters" style="margin-bottom: 2rem;">
+        <select id="category-filter">
+            <option value="all">All Categories</option>
+            <option value="tutoring">Tutoring</option>
+            <option value="hair">Hair</option>
+            <option value="laundry">Laundry</option>
+            <option value="gardening">Gardening</option>
+            <option value="cooking">Cooking</option>
+        </select>
+
+        <select id="price-filter">
+            <option value="all">All Prices</option>
+            <option value="50-100">R50–R100</option>
+            <option value="101-200">R101–R200</option>
+            <option value="201-300">R201–R300</option>
+        </select>
+    </div>
+
+    <!-- Example Service 1 -->
+    <section class="feature left card" data-category="tutoring" data-price="150">
+        <a href="#" class="image"><img src="images/pic01.jpg" alt="Tutoring Service" /></a>
+        <div class="content">
+            <h3>Sarah – Tutoring</h3>
+            <p>High school math tutoring. Price: R150/hr</p>
+            <a href="#booking" class="button">Book Now</a>
+        </div>
+    </section>
+
+    <!-- Example Service 2 -->
+    <section class="feature right card" data-category="hair" data-price="80">
+        <a href="#" class="image"><img src="images/pic02.jpg" alt="Hair Braiding" /></a>
+        <div class="content">
+            <h3>James – Hair Braiding</h3>
+            <p>Professional braiding services. Price: R80/style</p>
+            <a href="#booking" class="button">Book Now</a>
+        </div>
+    </section>
+
+    <!-- Example Service 3 -->
+    <section class="feature left card" data-category="cooking" data-price="200">
+        <a href="#" class="image"><img src="images/pic03.jpg" alt="Home Cooking Service" /></a>
+        <div class="content">
+            <h3>Linda – Home Cooking</h3>
+            <p>Delicious home-cooked meals delivered. Price: R200/meal</p>
+            <a href="#booking" class="button">Book Now</a>
+        </div>
+    </section>
+</div>
+
 
 				<!--
 				<div class="box container">
